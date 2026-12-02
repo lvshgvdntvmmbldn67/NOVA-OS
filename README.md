@@ -9,7 +9,7 @@
 | 5.9 | `NOVA_OS_5_9_Fixed_Final.zip` | исправленная сборка, голосовой помощник, браузер, звук |
 | 5.4 | `NOVA_OS_5_4_Google_Browser_and_Neural_Voices.zip` | Google-браузер и нейроголоса |
 
-Скачать: [Releases](https://github.com/lvshgvdntvmmbldn67/NOVA-OS/releases).
+Скачать: [NOVA OS 5.9](https://github.com/lvshgvdntvmmbldn67/NOVA-OS/releases/tag/v5.9) · [NOVA OS 5.4](https://github.com/lvshgvdntvmmbldn67/NOVA-OS/releases/tag/v5.4).
 
 ## Запуск из исходников
 
